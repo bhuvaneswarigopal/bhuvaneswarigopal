@@ -1,73 +1,188 @@
 
-# Bhuvaneswari | Senior Oracle APEX Developer
+<!-- ===================================================== -->
+<!--                 PROFILE HEADER                         -->
+<!-- ===================================================== -->
 
-**Senior Oracle APEX Developer | 6 Years of Experience | Oracle SQL | PL/SQL | REST API Integration | AI Integration**
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:141E30,50:243B55,100:4776A8&text=BHUVANESWARI%20GOPAL&fontColor=ffffff&fontSize=42&fontAlignY=45&desc=Senior%20Oracle%20APEX%20Developer%20%7C%20Enterprise%20Application%20Development&descSize=14&descAlignY=65&animation=fadeIn" width="100%" />
+
+<br/>
+
+### Building Enterprise Applications with Oracle Technologies
+
+**6 Years of Experience | Oracle APEX | SQL | PL/SQL | REST API**
+
+<br/>
+
+<a href="https://github.com/bhuvaneswarigopal">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/gopal-bhuvana-055875451/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:gopalbhuvanaoct18@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
-## Professional Summary
+## 👩‍💻 About Me
 
-Senior Oracle APEX Developer with 6 years of hands-on experience in designing, developing, enhancing, and maintaining enterprise business applications using Oracle APEX and Oracle Database.
+I am a **Senior Oracle APEX Developer** with 6 years of hands-on experience in designing, developing, enhancing, and maintaining enterprise applications.
 
-Experienced in translating business requirements into scalable application solutions, developing database objects, implementing business workflows, and integrating external services through REST APIs.
+My primary expertise is in Oracle APEX, Oracle Database, SQL, and PL/SQL, with practical experience in REST API integration and enterprise business application development.
 
-Strong technical expertise in Oracle APEX, SQL, PL/SQL, database programming, and enterprise application development, with additional practical exposure to AI integration within Oracle APEX applications.
+I have worked on business-critical applications covering procurement management, vendor billing, workforce management, field service operations, and reverse logistics.
 
-## Technical Skills
+I focus on building structured, reliable, and maintainable applications that address real-world business requirements.
 
-| Category | Technologies |
-|---|---|
-| Application Development | Oracle APEX |
-| Database | Oracle Database, SQL, PL/SQL |
-| Database Programming | Procedures, Functions, Packages, Triggers |
-| APEX Components | Interactive Reports, Interactive Grids, Dynamic Actions, Forms |
-| API Integration | REST APIs, Web Services, JSON |
-| AI Integration | AI Integration with Oracle APEX |
-| Development Tools | SQL Developer, Postman, Git, GitHub |
+### Professional Focus
 
-## Enterprise Application Projects
+- Enterprise application development using Oracle APEX.
+- Database programming and SQL performance optimization.
+- PL/SQL procedures, functions, packages, and triggers.
+- REST API integration and web services.
+- Business workflow automation.
+- Application enhancement, debugging, and maintenance.
+- Exploring AI integration possibilities within Oracle APEX.
 
-### 1. Enterprise Procurement & Vendor Management System
+---
+
+## 🛠️ Technical Stack
+
+<div align="center">
+
+### Core Technologies
+
+<img src="https://img.shields.io/badge/Oracle_APEX-C74634?style=for-the-badge&logo=oracle&logoColor=white" />
+<img src="https://img.shields.io/badge/Oracle_Database-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/PL%2FSQL-CC2927?style=for-the-badge&logo=oracle&logoColor=white" />
+
+### API & Integration
+
+<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+
+### Development Tools
+
+<img src="https://img.shields.io/badge/SQL_Developer-CC2927?style=for-the-badge&logo=oracle&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+
+### Currently Exploring
+
+<img src="https://img.shields.io/badge/AI_Integration-Learning-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
+
+</div>
+
+---
+
+## 🏢 Enterprise Application Projects
+
+### 01 | Enterprise Procurement & Vendor Management System
+
+**Technologies:** Oracle APEX | Oracle Database | SQL | PL/SQL
+
 - Developed and enhanced enterprise procurement functionalities.
 - Implemented vendor management workflows.
-- Supported database operations and business processes.
+- Supported database operations and business process requirements.
+- Worked on application enhancements and maintenance.
 
-### 2. Contractor Workforce & Vendor Billing Management Portal
+### 02 | Contractor Workforce & Vendor Billing Management Portal
+
+**Technologies:** Oracle APEX | SQL | PL/SQL
+
 - Worked on contractor workforce management functionalities.
-- Supported vendor billing workflows and operational processes.
+- Supported vendor billing workflows.
+- Implemented application enhancements based on business requirements.
+- Supported database-driven business operations.
 
-### 3. Field Service & Spare Parts Operations Management
-- Developed application functionalities for field service operations.
-- Supported spare parts management and operational workflows.
+### 03 | Field Service & Spare Parts Operations Management
 
-### 4. Reverse Logistics & RMA Management System
+**Technologies:** Oracle APEX | Oracle Database | SQL | PL/SQL
+
+- Developed and maintained field service application modules.
+- Worked on spare parts and operational workflows.
+- Implemented database-driven application functionalities.
+- Supported business process improvements.
+
+### 04 | Reverse Logistics & RMA Management System
+
+**Technologies:** Oracle APEX | Oracle Database | SQL | PL/SQL | REST API
+
 - Working on reverse logistics and Return Merchandise Authorization (RMA) workflows.
-- Developing enterprise application functionalities using Oracle APEX.
-- Exploring AI integration to enhance application capabilities.
-
-## Technical Portfolio
-
-My GitHub portfolio focuses on practical implementations and technical demonstrations in:
-
-- Oracle APEX Application Development
-- SQL & PL/SQL Programming
-- REST API Integration
-- AI Integration with Oracle APEX
-- Enterprise Database Solutions
-
-## Continuous Learning
-
-- Advanced Oracle APEX Development
-- Enterprise Application Architecture
-- REST API and Web Service Integration
-- AI-enabled Enterprise Applications
-- Database Performance Optimization
-
-## Professional Links
-
-- **LinkedIn:** [Professional Profile](https://www.linkedin.com/in/gopal-bhuvana-055875451/)
-- **GitHub:** [GitHub Portfolio](https://github.com/bhuvaneswarigopal)
+- Developing enterprise application functionalities.
+- Supporting database operations and business process automation.
+- Exploring AI integration opportunities within the application.
 
 ---
 
-**Building scalable enterprise applications with Oracle APEX, Oracle Database, SQL, PL/SQL, and modern integration technologies.**
+## 🔌 Technical Areas of Interest
+
+| Area | Focus |
+|---|---|
+| Oracle APEX | Enterprise application development |
+| SQL & PL/SQL | Database programming and optimization |
+| REST API | Application and external service integration |
+| Database Design | Data modelling and relational structures |
+| Application Security | Authentication and access control |
+| AI Integration | Currently learning and exploring AI capabilities |
+
+---
+
+## 📚 Continuous Learning
+
+Technology evolves continuously, and I believe in strengthening my technical foundation while exploring new development approaches.
+
+Currently focusing on:
+
+- Advanced Oracle APEX development.
+- SQL and PL/SQL optimization techniques.
+- REST API integration and web services.
+- Modern application architecture.
+- AI-assisted application development and integration concepts.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=bhuvaneswarigopal&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhuvaneswarigopal&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=bhuvaneswarigopal&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I am interested in connecting with professionals, developers, and teams working on Oracle technologies, enterprise application development, and modern database solutions.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/gopal-bhuvana-055875451/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="mailto:gopalbhuvanaoct18@gmail.com">
+<img src="https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail" />
+</a>
+
+<br/><br/>
+
+**Thank you for visiting my GitHub profile!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:4776A8&height=100&section=footer" width="100%" />
+
+</div>
