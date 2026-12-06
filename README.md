@@ -1,17 +1,24 @@
 
-<!-- ===================================================== -->
-<!--                 PROFILE HEADER                         -->
-<!-- ===================================================== -->
+<!-- ====================================================== -->
+<!--              BHUVANESWARI GOPAL | PROFILE              -->
+<!-- ====================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:141E30,50:243B55,100:4776A8&text=BHUVANESWARI%20GOPAL&fontColor=ffffff&fontSize=42&fontAlignY=45&desc=Senior%20Oracle%20APEX%20Developer%20%7C%20Enterprise%20Application%20Development&descSize=14&descAlignY=65&animation=fadeIn" width="100%" />
+<!-- Animated Header Background -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776A8&height=200&section=header" width="100%" />
 
-<br/>
+<!-- FULL NAME ANIMATION -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=2500&pause=1200&color=2563EB&center=true&vCenter=true&width=1000&height=85&repeat=true&lines=BHUVANESWARI+GOPAL" alt="BHUVANESWARI GOPAL" />
 
-### Building Enterprise Applications with Oracle Technologies
+<h2>Senior Oracle APEX Developer</h2>
 
-**6 Years of Experience | Oracle APEX | SQL | PL/SQL | REST API**
+<h3>Building Enterprise Applications with Oracle Technologies</h3>
+
+<p>
+<b>6 Years of Experience</b> |
+Oracle APEX | SQL | PL/SQL | REST API
+</p>
 
 <br/>
 
@@ -25,6 +32,10 @@
 <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=bhuvaneswarigopal&label=PROFILE+VIEWS&color=4776A8&style=flat-square" />
+
 </div>
 
 ---
@@ -33,11 +44,11 @@
 
 I am a **Senior Oracle APEX Developer** with 6 years of hands-on experience in designing, developing, enhancing, and maintaining enterprise applications.
 
-My primary expertise is in Oracle APEX, Oracle Database, SQL, and PL/SQL, with practical experience in REST API integration and enterprise business application development.
+My primary expertise includes Oracle APEX, Oracle Database, SQL, and PL/SQL, along with practical experience in REST API integration and enterprise business application development.
 
 I have worked on business-critical applications covering procurement management, vendor billing, workforce management, field service operations, and reverse logistics.
 
-I focus on building structured, reliable, and maintainable applications that address real-world business requirements.
+I focus on building structured, reliable, scalable, and maintainable applications that address real-world business requirements.
 
 ### Professional Focus
 
@@ -76,7 +87,7 @@ I focus on building structured, reliable, and maintainable applications that add
 
 ### Currently Exploring
 
-<img src="https://img.shields.io/badge/AI_Integration-Learning-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/AI_Integration-Currently_Learning-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
 
 </div>
 
@@ -183,6 +194,6 @@ I am interested in connecting with professionals, developers, and teams working 
 
 **Thank you for visiting my GitHub profile!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:4776A8&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:4776A8&height=120&section=footer" width="100%" />
 
 </div>
